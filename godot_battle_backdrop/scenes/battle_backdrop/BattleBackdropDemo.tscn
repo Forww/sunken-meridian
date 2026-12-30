@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/battle_backdrop/BackdropDemoCamera.gd" id="1_demo"]
+[ext_resource type="PackedScene" path="res://scenes/battle_backdrop/BattleBackdrop.tscn" id="2_backdrop"]
+
+[node name="BattleBackdropDemo" type="Node2D"]
+script = ExtResource("1_demo")
+
+[node name="BattleBackdrop" parent="." instance=ExtResource("2_backdrop")]
+
+[node name="PreviewCamera" type="Camera2D" parent="."]
+enabled = true
+position_smoothing_enabled = false
